@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/workspace/
+.streamlit/secrets.toml
+.DS_Store
+
+# Machine-specific tooling config (contains absolute interpreter paths)
+.claude/
+

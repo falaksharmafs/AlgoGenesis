@@ -1,0 +1,16 @@
+# Core
+streamlit>=1.32
+langgraph>=0.2.30
+plotly>=5.18
+networkx>=3.0
+numpy>=1.24
+pandas>=2.0
+python-dotenv>=1.0
+
+# Model providers — all optional. With none of them installed or keyed,
+# the laboratory runs in Simulation mode and the benchmarks still execute.
+anthropic>=0.40
+openai>=1.40
+# google-generativeai>=0.8      # Gemini
+# DeepSeek speaks the OpenAI wire format and needs no extra package.
+# Ollama is reached over plain HTTP and needs no extra package.
